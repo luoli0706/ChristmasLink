@@ -1,0 +1,350 @@
+.admin-pools-container {
+  min-height: 100vh;
+  padding: 80px 20px 40px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.admin-pools-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.admin-pools-header h2 {
+  font-size: 2.5rem;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.admin-controls {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.admin-badge {
+  background: linear-gradient(135deg, var(--christmas-red), var(--christmas-gold));
+  color: white;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.logout-button, .create-pool-btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.logout-button {
+  background-color: var(--christmas-red);
+  color: white;
+}
+
+.logout-button:hover {
+  background-color: #a31a1a;
+  transform: translateY(-2px);
+}
+
+.create-pool-btn {
+  background-color: var(--christmas-green);
+  color: white;
+}
+
+.create-pool-btn:hover {
+  background-color: #0d6832;
+  transform: translateY(-2px);
+}
+
+.error-message {
+  background-color: #fee;
+  border: 1px solid var(--christmas-red);
+  color: var(--christmas-red);
+  padding: 16px;
+  border-radius: 8px;
+  margin-bottom: 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.error-message button {
+  background: none;
+  border: none;
+  color: var(--christmas-red);
+  font-size: 1.5rem;
+  cursor: pointer;
+  padding: 0;
+  width: 30px;
+  height: 30px;
+}
+
+.admin-pools-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+.pools-list {
+  background-color: var(--bg-secondary);
+  border-radius: 16px;
+  padding: 24px;
+}
+
+.pools-list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.pools-list-header h3 {
+  margin: 0;
+  color: var(--text-primary);
+  font-size: 1.5rem;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 60px 20px;
+  color: var(--text-secondary);
+}
+
+.pools-grid {
+  display: grid;
+  gap: 16px;
+}
+
+.pool-card {
+  background-color: var(--bg-primary);
+  border: 2px solid var(--border-color);
+  border-radius: 12px;
+  padding: 20px;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  cursor: pointer;
+}
+
+.pool-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 16px var(--shadow-light);
+}
+
+.pool-card.selected {
+  border-color: var(--christmas-green);
+  background-color: rgba(16, 124, 65, 0.05);
+}
+
+.pool-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.pool-header h4 {
+  margin: 0;
+  color: var(--text-primary);
+  font-size: 1.2rem;
+}
+
+.pool-status {
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: white;
+}
+
+.pool-status.active {
+  background-color: var(--christmas-green);
+}
+
+.pool-status.matched {
+  background-color: var(--christmas-gold);
+  color: var(--bg-primary);
+}
+
+.pool-status.expired {
+  background-color: #666;
+}
+
+.pool-description {
+  color: var(--text-secondary);
+  margin: 8px 0;
+  font-size: 0.9rem;
+}
+
+.pool-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+.pool-actions {
+  display: flex;
+  gap: 8px;
+  margin-left: auto;
+}
+
+.pool-details {
+  background-color: var(--bg-secondary);
+  border-radius: 16px;
+  padding: 24px;
+  max-height: 80vh;
+  overflow-y: auto;
+}
+
+.details-header {
+  margin-bottom: 24px;
+}
+
+.details-header h3 {
+  margin: 0;
+  color: var(--text-primary);
+  font-size: 1.5rem;
+}
+
+.loading {
+  text-align: center;
+  padding: 40px;
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+}
+
+.users-list {
+  display: grid;
+  gap: 16px;
+}
+
+.user-card {
+  background-color: var(--bg-primary);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  transition: all 0.3s ease;
+}
+
+.user-card:hover {
+  box-shadow: 0 2px 8px var(--shadow-light);
+}
+
+.user-info {
+  flex: 1;
+}
+
+.user-info h5 {
+  margin: 0 0 12px 0;
+  color: var(--text-primary);
+  font-size: 1.1rem;
+}
+
+.user-data {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.data-item {
+  display: flex;
+  gap: 8px;
+  font-size: 0.9rem;
+}
+
+.data-key {
+  color: var(--text-secondary);
+  font-weight: 600;
+  min-width: 100px;
+}
+
+.data-value {
+  color: var(--text-primary);
+}
+
+.join-date {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  font-style: italic;
+}
+
+.delete-user-btn {
+  background-color: transparent;
+  border: 2px solid var(--christmas-red);
+  color: var(--christmas-red);
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.delete-user-btn:hover {
+  background-color: var(--christmas-red);
+  color: white;
+  transform: scale(1.05);
+}
+
+/* Responsive design */
+@media (max-width: 1024px) {
+  .admin-pools-content {
+    grid-template-columns: 1fr;
+  }
+
+  .pool-details {
+    max-height: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .admin-pools-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .admin-controls {
+    flex-wrap: wrap;
+  }
+
+  .pools-list-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .pool-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .pool-actions {
+    width: 100%;
+    justify-content: flex-end;
+  }
+
+  .user-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .delete-user-btn {
+    width: 100%;
+  }
+}
